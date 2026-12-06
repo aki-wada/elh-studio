@@ -34,6 +34,15 @@ Read [Validation](docs/VALIDATION.md) for reference definitions, individual erro
 
 The automatic-localization template is an average of six public VS-SEG cases and their mirrors. The LUMEN cochlear skeleton is derived from IE-Map. Evaluation anatomy comes from the public IE-Vnet sample data. Source-derived material is not wholly artificial. See [third-party notices](THIRD_PARTY_NOTICES.txt).
 
-Cite the software using [CITATION.cff](CITATION.cff) and state the version used. The related manuscript is in preparation; no publication DOI or accepted conference citation is assigned here.
+Cite the software using [CITATION.cff](CITATION.cff) and state the version used. Each public version is archived on Zenodo with its own DOI:
+
+| Version | DOI |
+|---|---|
+| All versions (concept DOI; resolves to the latest version) | [10.5281/zenodo.24892019](https://doi.org/10.5281/zenodo.24892019) |
+| 1.3.2 | [10.5281/zenodo.24893075](https://doi.org/10.5281/zenodo.24893075) |
+| 1.3.1.1 (operation manuals only; cite the software as 1.3.1) | [10.5281/zenodo.24892928](https://doi.org/10.5281/zenodo.24892928) |
+| 1.3.1 | [10.5281/zenodo.24892020](https://doi.org/10.5281/zenodo.24892020) |
+
+The related manuscript is in preparation; no publication DOI or accepted conference citation is assigned here.
 
 Report reproducible issues through this repository when available. Include the app version, browser and steps, and omit patient images and identifying information.
